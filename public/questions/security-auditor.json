@@ -1,0 +1,3416 @@
+{
+  "role": "Security Auditor",
+  "totalQuestions": 100,
+  "assessments": {
+    "bigfive": {
+      "name": "HEXACO Personality",
+      "questions": [
+        {
+          "id": "security-auditor_hexaco_ho_1",
+          "dimension": "honesty humility",
+          "text": "I would never accept bribes or unethical incentives in my audit",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Nunca aceitaria subornos ou incentivos antiéticos no meu auditoria"
+        },
+        {
+          "id": "security-auditor_hexaco_ho_2",
+          "dimension": "honesty humility",
+          "text": "I would never take credit for audit I didn't create",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Nunca levaria o crédito por auditoria I didn't create"
+        },
+        {
+          "id": "security-auditor_hexaco_ho_3",
+          "dimension": "honesty humility",
+          "text": "I deserve special treatment due to my expertise in audit",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mereço tratamento especial devido à minha especialização em auditoria"
+        },
+        {
+          "id": "security-auditor_hexaco_ho_4",
+          "dimension": "honesty humility",
+          "text": "I am honest about my mistakes even when reviewing security",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou honesto sobre a minha erros even when reviewing segurança"
+        },
+        {
+          "id": "security-auditor_hexaco_ho_5",
+          "dimension": "honesty humility",
+          "text": "I feel entitled to make decisions without team consensus",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sinto-me no direito de make decisões without team consensus"
+        },
+        {
+          "id": "security-auditor_hexaco_ho_6",
+          "dimension": "honesty humility",
+          "text": "I would never claim audit achievements I didn't actually accomplish",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Nunca reivindicaria auditoria conquistas I didn't actually accomplish"
+        },
+        {
+          "id": "security-auditor_hexaco_ho_7",
+          "dimension": "honesty humility",
+          "text": "I expect preferential access to audit resources and tools",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Espero access to auditoria recursos e ferramentas"
+        },
+        {
+          "id": "security-auditor_hexaco_ho_8",
+          "dimension": "honesty humility",
+          "text": "I am transparent about my limitations when facing new audit tasks",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou transparente sobre a minha limitations when facing novos auditoria tarefas"
+        },
+        {
+          "id": "security-auditor_hexaco_ho_9",
+          "dimension": "honesty humility",
+          "text": "I believe my role makes me more important than others",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Acredito que o meu papel me torna more important than oars"
+        },
+        {
+          "id": "security-auditor_hexaco_ho_10",
+          "dimension": "honesty humility",
+          "text": "I maintain ethical standards even when not being monitored",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho padrões éticos mesmo quando não estou a ser monitorizado"
+        },
+        {
+          "id": "security-auditor_hexaco_em_1",
+          "dimension": "emotionality",
+          "text": "I feel anxious when audit is being reviewed",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sinto ansiedade quando auditoria está a ser revisto"
+        },
+        {
+          "id": "security-auditor_hexaco_em_2",
+          "dimension": "emotionality",
+          "text": "I need emotional support after major security failures",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Preciso de apoio emocional após grandes segurança falhas"
+        },
+        {
+          "id": "security-auditor_hexaco_em_3",
+          "dimension": "emotionality",
+          "text": "I remain emotionally detached when audit projects are cancelled",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho-me emocionalmente distante quando auditoria projetos são cancelados"
+        },
+        {
+          "id": "security-auditor_hexaco_em_4",
+          "dimension": "emotionality",
+          "text": "I form strong emotional bonds with teammates in security",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Crio laços emocionais fortes com teammates in segurança"
+        },
+        {
+          "id": "security-auditor_hexaco_em_5",
+          "dimension": "emotionality",
+          "text": "I can analyze audit issues without feeling defensive",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Consigo analisar auditoria problemas sem me sentir na defensiva"
+        },
+        {
+          "id": "security-auditor_hexaco_em_6",
+          "dimension": "emotionality",
+          "text": "I feel deeply affected when criticized about my security",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sinto-me profundamente afetado quando criticado sobre a minha segurança"
+        },
+        {
+          "id": "security-auditor_hexaco_em_7",
+          "dimension": "emotionality",
+          "text": "I share my concerns openly during audit retrospectives",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Partilho as minhas preocupações abertamente durante auditoria retrospetivas"
+        },
+        {
+          "id": "security-auditor_hexaco_em_8",
+          "dimension": "emotionality",
+          "text": "I stay fearless when facing challenging security scenarios",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho-me destemido ao enfrentar desafiantes segurança cenários"
+        },
+        {
+          "id": "security-auditor_hexaco_em_9",
+          "dimension": "emotionality",
+          "text": "I empathize strongly with junior team members learning audit who struggle",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Empatizo fortemente com júnior team members a aprender auditoria que têm dificuldades"
+        },
+        {
+          "id": "security-auditor_hexaco_em_10",
+          "dimension": "emotionality",
+          "text": "I need reassurance after security mistakes",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Preciso de reafirmação após segurança erros"
+        },
+        {
+          "id": "security-auditor_hexaco_ex_1",
+          "dimension": "extraversion",
+          "text": "I actively communicate during audit discussions",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Comunico ativamente durante auditoria discussões"
+        },
+        {
+          "id": "security-auditor_hexaco_ex_2",
+          "dimension": "extraversion",
+          "text": "I am comfortable being the center of attention when presenting security to stakeholders",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sinto-me confortável a ser o centro das atenções quando ao apresentar segurança aos stakeholders"
+        },
+        {
+          "id": "security-auditor_hexaco_ex_3",
+          "dimension": "extraversion",
+          "text": "I prefer working independently rather than collaborative audit sessions",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro trabalhar de forma independente em vez de colaborativas auditoria sessões"
+        },
+        {
+          "id": "security-auditor_hexaco_ex_4",
+          "dimension": "extraversion",
+          "text": "I energize others through sharing insights about security",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Energizo os outros através de partilhar insights sobre segurança"
+        },
+        {
+          "id": "security-auditor_hexaco_ex_5",
+          "dimension": "extraversion",
+          "text": "I find constant team meetings and audit events mentally draining",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Considero que reuniões de equipa e auditoria eventos esgota-me mentalmente"
+        },
+        {
+          "id": "security-auditor_hexaco_ex_6",
+          "dimension": "extraversion",
+          "text": "I thrive when leading security workshops",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prospero quando lidero segurança workshops"
+        },
+        {
+          "id": "security-auditor_hexaco_ex_7",
+          "dimension": "extraversion",
+          "text": "I prefer observing rather than actively participating",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro observar em vez de participar ativamente"
+        },
+        {
+          "id": "security-auditor_hexaco_ex_8",
+          "dimension": "extraversion",
+          "text": "I am the most vocal person during audit planning meetings",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou a pessoa mais vocal durante auditoria reuniões de planeamento"
+        },
+        {
+          "id": "security-auditor_hexaco_ex_9",
+          "dimension": "extraversion",
+          "text": "I need quiet focus time away from constant team collaboration",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Preciso de tempo de concentração silenciosa longe de colaboração constante da equipa"
+        },
+        {
+          "id": "security-auditor_hexaco_ex_10",
+          "dimension": "extraversion",
+          "text": "I enjoy being the primary security lead",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Gosto de ser o principal segurança líder"
+        },
+        {
+          "id": "security-auditor_hexaco_ag_1",
+          "dimension": "agreeableness",
+          "text": "I forgive teammates in security quickly when they make mistakes",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Perdoo teammates in segurança rapidamente quando cometem erros"
+        },
+        {
+          "id": "security-auditor_hexaco_ag_2",
+          "dimension": "agreeableness",
+          "text": "I work cooperatively even with people I disagree with",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Trabalho cooperativamente mesmo com pessoas com quem discordo"
+        },
+        {
+          "id": "security-auditor_hexaco_ag_3",
+          "dimension": "agreeableness",
+          "text": "I hold grudges against those who challenge my security",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Guardo rancor contra aqueles que challenge a minha segurança"
+        },
+        {
+          "id": "security-auditor_hexaco_ag_4",
+          "dimension": "agreeableness",
+          "text": "I am patient when teaching newcomers to audit",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou paciente ao ensinar novoscomers to auditoria"
+        },
+        {
+          "id": "security-auditor_hexaco_ag_5",
+          "dimension": "agreeableness",
+          "text": "I get angry when people question my security strategies",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Fico irritado quando as pessoas questionam segurança estratégias"
+        },
+        {
+          "id": "security-auditor_hexaco_ag_6",
+          "dimension": "agreeableness",
+          "text": "I maintain composure during disagreements",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho a compostura durante desacordos"
+        },
+        {
+          "id": "security-auditor_hexaco_ag_7",
+          "dimension": "agreeableness",
+          "text": "I find it hard to let go of past conflicts",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "É difícil para mim deixar ir conflitos passados"
+        },
+        {
+          "id": "security-auditor_hexaco_ag_8",
+          "dimension": "agreeableness",
+          "text": "I stay calm when my audit approach is questioned",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho-me calmo quando a minha auditoria abordagem é questionada"
+        },
+        {
+          "id": "security-auditor_hexaco_ag_9",
+          "dimension": "agreeableness",
+          "text": "I seek to prove wrong those who doubted me",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Procuro provar que estão errados aqueles que duvidaram de mim"
+        },
+        {
+          "id": "security-auditor_hexaco_ag_10",
+          "dimension": "agreeableness",
+          "text": "I collaborate well with diverse personalities",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Colaboro bem com personalidades diversas"
+        },
+        {
+          "id": "security-auditor_hexaco_co_1",
+          "dimension": "conscientiousness",
+          "text": "I always complete thorough audit research before major security",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sempre completo auditoria pesquisa antes de grandes segurança"
+        },
+        {
+          "id": "security-auditor_hexaco_co_2",
+          "dimension": "conscientiousness",
+          "text": "I keep detailed records of all audit deliverables",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho registos detalhados de all auditoria entregáveis"
+        },
+        {
+          "id": "security-auditor_hexaco_co_3",
+          "dimension": "conscientiousness",
+          "text": "I sometimes skip security reviews when feeling confident",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Às vezes ignoro segurança revisões quando me sinto confiante"
+        },
+        {
+          "id": "security-auditor_hexaco_co_4",
+          "dimension": "conscientiousness",
+          "text": "I strictly follow audit best practices even under time pressure",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sigo estritamente auditoria melhores práticas mesmo sob pressão de tempo"
+        },
+        {
+          "id": "security-auditor_hexaco_co_5",
+          "dimension": "conscientiousness",
+          "text": "I abandon audit best practices when deadlines are tight",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Abandono auditoria melhores práticas quando os prazos são apertados"
+        },
+        {
+          "id": "security-auditor_hexaco_co_6",
+          "dimension": "conscientiousness",
+          "text": "I am highly organized in managing audit tasks and deadlines",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou altamente organizado na gestão de auditoria tarefas e prazos"
+        },
+        {
+          "id": "security-auditor_hexaco_co_7",
+          "dimension": "conscientiousness",
+          "text": "I act impulsively rather than following systematic security methodology",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Ajo impulsivamente em vez de seguir sistemática segurança metodologia"
+        },
+        {
+          "id": "security-auditor_hexaco_co_8",
+          "dimension": "conscientiousness",
+          "text": "I meticulously plan before executing implementing audit",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "I meticulously plan antes de executing implementar auditoria"
+        },
+        {
+          "id": "security-auditor_hexaco_co_9",
+          "dimension": "conscientiousness",
+          "text": "I struggle to maintain discipline when under security deadline pressure",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Tenho dificuldade em manter a disciplina quando sob segurança pressão de prazos"
+        },
+        {
+          "id": "security-auditor_hexaco_co_10",
+          "dimension": "conscientiousness",
+          "text": "I always review audit thoroughly before finalizing",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sempre revejo auditoria thoroughly antes de finalizing"
+        },
+        {
+          "id": "security-auditor_hexaco_op_1",
+          "dimension": "openness",
+          "text": "I am fascinated by innovative approaches to audit",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Fico fascinado por abordagens para auditoria"
+        },
+        {
+          "id": "security-auditor_hexaco_op_2",
+          "dimension": "openness",
+          "text": "I enjoy experimenting with cutting-edge security",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Gosto de experimentar vanguarda segurança"
+        },
+        {
+          "id": "security-auditor_hexaco_op_3",
+          "dimension": "openness",
+          "text": "I prefer sticking to traditional proven audit techniques only",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro manter-me nas comprovadas auditoria técnicas apenas"
+        },
+        {
+          "id": "security-auditor_hexaco_op_4",
+          "dimension": "openness",
+          "text": "I love exploring theoretical aspects of security",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Adoro explorar aspetos teóricos de segurança"
+        },
+        {
+          "id": "security-auditor_hexaco_op_5",
+          "dimension": "openness",
+          "text": "I avoid trying unproven audit methods",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Evito experimentar uncomprovadas auditoria métodos"
+        },
+        {
+          "id": "security-auditor_hexaco_op_6",
+          "dimension": "openness",
+          "text": "I am drawn to creative solutions for security problems",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou atraído por soluções criativas para segurança problemas"
+        },
+        {
+          "id": "security-auditor_hexaco_op_7",
+          "dimension": "openness",
+          "text": "I focus only on proven, safe approaches",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "I focus apenas on comprovadas, safe approaches"
+        },
+        {
+          "id": "security-auditor_hexaco_op_8",
+          "dimension": "openness",
+          "text": "I imagine future possibilities in the future of audit",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Imagino possibilidades futuras em o futuro de auditoria"
+        },
+        {
+          "id": "security-auditor_hexaco_op_9",
+          "dimension": "openness",
+          "text": "I am skeptical of experimental experimental security ideas",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou cético em relação a experimentais segurança ideias"
+        },
+        {
+          "id": "security-auditor_hexaco_op_10",
+          "dimension": "openness",
+          "text": "I actively seek diverse perspectives from different audit communities",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Procuro ativamente perspetivas diversas de diferentes auditoria comunidades"
+        }
+      ]
+    },
+    "behavioral": {
+      "name": "Behavioral Styles",
+      "questions": [
+        {
+          "id": "security-auditor_behavioral_dom_1",
+          "dimension": "dominance",
+          "text": "I take charge of audit decisions",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Tomo conta de auditoria decisões"
+        },
+        {
+          "id": "security-auditor_behavioral_dom_2",
+          "dimension": "dominance",
+          "text": "I am direct and assertive about security quality",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou direto e assertivo sobre segurança qualidade"
+        },
+        {
+          "id": "security-auditor_behavioral_dom_3",
+          "dimension": "dominance",
+          "text": "I prefer following others' lead",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro seguir a liderança dos outros"
+        },
+        {
+          "id": "security-auditor_behavioral_dom_4",
+          "dimension": "dominance",
+          "text": "I compete to achieve be the best at audit",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Compito para alcançar ser o melhor em auditoria"
+        },
+        {
+          "id": "security-auditor_behavioral_dom_5",
+          "dimension": "dominance",
+          "text": "I avoid confrontation",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Evito confrontos"
+        },
+        {
+          "id": "security-auditor_behavioral_dom_6",
+          "dimension": "dominance",
+          "text": "I make quick, decisive moves when security issues arise",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Tomo decisões rápidas e decisivas quando segurança problemas surgem"
+        },
+        {
+          "id": "security-auditor_behavioral_dom_7",
+          "dimension": "dominance",
+          "text": "I let others drive the direction",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Deixo os outros conduzirem a direção"
+        },
+        {
+          "id": "security-auditor_behavioral_dom_8",
+          "dimension": "dominance",
+          "text": "I challenge traditional audit conventions",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Desafio auditoria convenções"
+        },
+        {
+          "id": "security-auditor_behavioral_dom_9",
+          "dimension": "dominance",
+          "text": "I prefer consensus over asserting my views",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro consenso em vez de impor as minhas opiniões"
+        },
+        {
+          "id": "security-auditor_behavioral_dom_10",
+          "dimension": "dominance",
+          "text": "I thrive under pressure during security crises",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prospero sob pressão durante segurança crises"
+        },
+        {
+          "id": "security-auditor_behavioral_inf_1",
+          "dimension": "influence",
+          "text": "I am enthusiastic when discussing audit opportunities",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou entusiasta ao discutir auditoria oportunidades"
+        },
+        {
+          "id": "security-auditor_behavioral_inf_2",
+          "dimension": "influence",
+          "text": "I motivate others to join new security initiatives",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Motivo os outros a join novos segurança iniciativas"
+        },
+        {
+          "id": "security-auditor_behavioral_inf_3",
+          "dimension": "influence",
+          "text": "I prefer audit documentation over verbal interactions",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro auditoria documentação em vez de interações verbais"
+        },
+        {
+          "id": "security-auditor_behavioral_inf_4",
+          "dimension": "influence",
+          "text": "I build strong relationships in the security community",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Construo relacionamentos fortes em a segurança comunidade"
+        },
+        {
+          "id": "security-auditor_behavioral_inf_5",
+          "dimension": "influence",
+          "text": "I am reserved and quiet during audit meetings",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou reservado e silencioso durante auditoria reuniões"
+        },
+        {
+          "id": "security-auditor_behavioral_inf_6",
+          "dimension": "influence",
+          "text": "I inspire others with my vision for security",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Inspiro os outros com a minha visão para segurança"
+        },
+        {
+          "id": "security-auditor_behavioral_inf_7",
+          "dimension": "influence",
+          "text": "I work better alone than collaboratively",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Trabalho melhor sozinho do que colaborativamente"
+        },
+        {
+          "id": "security-auditor_behavioral_inf_8",
+          "dimension": "influence",
+          "text": "I am optimistic about audit success",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou otimista sobre auditoria sucesso"
+        },
+        {
+          "id": "security-auditor_behavioral_inf_9",
+          "dimension": "influence",
+          "text": "I avoid security networking events",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Evito segurança redeing eventos"
+        },
+        {
+          "id": "security-auditor_behavioral_inf_10",
+          "dimension": "influence",
+          "text": "I generate excitement about new audit projects",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Gero entusiasmo sobre novos auditoria projetos"
+        },
+        {
+          "id": "security-auditor_behavioral_ste_1",
+          "dimension": "steadiness",
+          "text": "I maintain composure during security pressure",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho a compostura durante segurança pressão"
+        },
+        {
+          "id": "security-auditor_behavioral_ste_2",
+          "dimension": "steadiness",
+          "text": "I prefer stable, consistent audit methods",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro stable, consistentes auditoria métodos"
+        },
+        {
+          "id": "security-auditor_behavioral_ste_3",
+          "dimension": "steadiness",
+          "text": "I thrive on constant change and variety",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prospero com mudanças constantes e variedade"
+        },
+        {
+          "id": "security-auditor_behavioral_ste_4",
+          "dimension": "steadiness",
+          "text": "I am patient and supportive with junior team members learning audit",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou paciente e prestável com júnior team members a aprender auditoria"
+        },
+        {
+          "id": "security-auditor_behavioral_ste_5",
+          "dimension": "steadiness",
+          "text": "I get restless with slow-moving security workflows",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Fico inquieto com segurança fluxos de trabalho"
+        },
+        {
+          "id": "security-auditor_behavioral_ste_6",
+          "dimension": "steadiness",
+          "text": "I value long-term professional audit relationships",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Valorizo profissionais auditoria relacionamentos"
+        },
+        {
+          "id": "security-auditor_behavioral_ste_7",
+          "dimension": "steadiness",
+          "text": "I adapt quickly to different security situations",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Adapto-me rapidamente a diferentes segurança situações"
+        },
+        {
+          "id": "security-auditor_behavioral_ste_8",
+          "dimension": "steadiness",
+          "text": "I am consistent in my audit practices",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou consistentese nos meus auditoria práticas"
+        },
+        {
+          "id": "security-auditor_behavioral_ste_9",
+          "dimension": "steadiness",
+          "text": "I embrace rapid changes",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Abraço mudanças rápidas"
+        },
+        {
+          "id": "security-auditor_behavioral_ste_10",
+          "dimension": "steadiness",
+          "text": "I create stability in chaotic security environments",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Crio estabilidade em caóticos segurança ambientes"
+        },
+        {
+          "id": "security-auditor_behavioral_com_1",
+          "dimension": "compliance",
+          "text": "I follow audit standards and guidelines carefully",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sigo auditoria padrões e diretrizes cuidadosamente"
+        },
+        {
+          "id": "security-auditor_behavioral_com_2",
+          "dimension": "compliance",
+          "text": "I analyze security requirements systematically before acting",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Analiso segurança requisitos sistemáticaally antes de acting"
+        },
+        {
+          "id": "security-auditor_behavioral_com_3",
+          "dimension": "compliance",
+          "text": "I prefer flexibility over rigid structures",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro flexibility over rigid structures"
+        },
+        {
+          "id": "security-auditor_behavioral_com_4",
+          "dimension": "compliance",
+          "text": "I demand high quality in audit",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Exijo alta qualidade em auditoria"
+        },
+        {
+          "id": "security-auditor_behavioral_com_5",
+          "dimension": "compliance",
+          "text": "I take risks without much analysis",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Corro riscos sem muita análise"
+        },
+        {
+          "id": "security-auditor_behavioral_com_6",
+          "dimension": "compliance",
+          "text": "I maintain precise audit records",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho auditoria registos"
+        },
+        {
+          "id": "security-auditor_behavioral_com_7",
+          "dimension": "compliance",
+          "text": "I bend rules when opportunities arise",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Dobro regras quando surgem oportunidades"
+        },
+        {
+          "id": "security-auditor_behavioral_com_8",
+          "dimension": "compliance",
+          "text": "I value attention to detail in security",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Valorizo a atenção ao detalhe em segurança"
+        },
+        {
+          "id": "security-auditor_behavioral_com_9",
+          "dimension": "compliance",
+          "text": "I act on intuition rather than systematic planning",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Ajo por intuição em vez de planeamento sistemático"
+        },
+        {
+          "id": "security-auditor_behavioral_com_10",
+          "dimension": "compliance",
+          "text": "I adhere strictly to audit best practices",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Adiro estritamente a auditoria melhores práticas"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3416 @@
+{
+  "role": "Writer/Copywriter",
+  "totalQuestions": 100,
+  "assessments": {
+    "bigfive": {
+      "name": "HEXACO Personality",
+      "questions": [
+        {
+          "id": "writer-copywriter_hexaco_ho_1",
+          "dimension": "honesty humility",
+          "text": "I would never accept bribes or unethical incentives in my copy",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Nunca aceitaria subornos ou incentivos antiéticos no meu copy"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ho_2",
+          "dimension": "honesty humility",
+          "text": "I would never take credit for copy I didn't create",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Nunca levaria o crédito por copy I didn't create"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ho_3",
+          "dimension": "honesty humility",
+          "text": "I deserve special treatment due to my expertise in copy",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mereço tratamento especial devido à minha especialização em copy"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ho_4",
+          "dimension": "honesty humility",
+          "text": "I am honest about my mistakes even when reviewing writing",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou honesto sobre a minha erros even when reviewing escrita"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ho_5",
+          "dimension": "honesty humility",
+          "text": "I feel entitled to make decisions without team consensus",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sinto-me no direito de make decisões without team consensus"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ho_6",
+          "dimension": "honesty humility",
+          "text": "I would never claim copy achievements I didn't actually accomplish",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Nunca reivindicaria copy conquistas I didn't actually accomplish"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ho_7",
+          "dimension": "honesty humility",
+          "text": "I expect preferential access to copy resources and tools",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Espero access to copy recursos e ferramentas"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ho_8",
+          "dimension": "honesty humility",
+          "text": "I am transparent about my limitations when facing new copy tasks",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou transparente sobre a minha limitations when facing novos copy tarefas"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ho_9",
+          "dimension": "honesty humility",
+          "text": "I believe my role makes me more important than others",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Acredito que o meu papel me torna more important than oars"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ho_10",
+          "dimension": "honesty humility",
+          "text": "I maintain ethical standards even when not being monitored",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho padrões éticos mesmo quando não estou a ser monitorizado"
+        },
+        {
+          "id": "writer-copywriter_hexaco_em_1",
+          "dimension": "emotionality",
+          "text": "I feel anxious when copy is being reviewed",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sinto ansiedade quando copy está a ser revisto"
+        },
+        {
+          "id": "writer-copywriter_hexaco_em_2",
+          "dimension": "emotionality",
+          "text": "I need emotional support after major writing failures",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Preciso de apoio emocional após grandes escrita falhas"
+        },
+        {
+          "id": "writer-copywriter_hexaco_em_3",
+          "dimension": "emotionality",
+          "text": "I remain emotionally detached when copy projects are cancelled",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho-me emocionalmente distante quando copy projetos são cancelados"
+        },
+        {
+          "id": "writer-copywriter_hexaco_em_4",
+          "dimension": "emotionality",
+          "text": "I form strong emotional bonds with teammates in writing",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Crio laços emocionais fortes com teammates in escrita"
+        },
+        {
+          "id": "writer-copywriter_hexaco_em_5",
+          "dimension": "emotionality",
+          "text": "I can analyze copy issues without feeling defensive",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Consigo analisar copy problemas sem me sentir na defensiva"
+        },
+        {
+          "id": "writer-copywriter_hexaco_em_6",
+          "dimension": "emotionality",
+          "text": "I feel deeply affected when criticized about my writing",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sinto-me profundamente afetado quando criticado sobre a minha escrita"
+        },
+        {
+          "id": "writer-copywriter_hexaco_em_7",
+          "dimension": "emotionality",
+          "text": "I share my concerns openly during copy retrospectives",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Partilho as minhas preocupações abertamente durante copy retrospetivas"
+        },
+        {
+          "id": "writer-copywriter_hexaco_em_8",
+          "dimension": "emotionality",
+          "text": "I stay fearless when facing challenging writing scenarios",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho-me destemido ao enfrentar desafiantes escrita cenários"
+        },
+        {
+          "id": "writer-copywriter_hexaco_em_9",
+          "dimension": "emotionality",
+          "text": "I empathize strongly with junior team members learning copy who struggle",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Empatizo fortemente com júnior team members a aprender copy que têm dificuldades"
+        },
+        {
+          "id": "writer-copywriter_hexaco_em_10",
+          "dimension": "emotionality",
+          "text": "I need reassurance after writing mistakes",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Preciso de reafirmação após escrita erros"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ex_1",
+          "dimension": "extraversion",
+          "text": "I actively communicate during copy discussions",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Comunico ativamente durante copy discussões"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ex_2",
+          "dimension": "extraversion",
+          "text": "I am comfortable being the center of attention when presenting writing to stakeholders",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sinto-me confortável a ser o centro das atenções quando ao apresentar escrita aos stakeholders"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ex_3",
+          "dimension": "extraversion",
+          "text": "I prefer working independently rather than collaborative copy sessions",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro trabalhar de forma independente em vez de colaborativas copy sessões"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ex_4",
+          "dimension": "extraversion",
+          "text": "I energize others through sharing insights about writing",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Energizo os outros através de partilhar insights sobre escrita"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ex_5",
+          "dimension": "extraversion",
+          "text": "I find constant team meetings and copy events mentally draining",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Considero que reuniões de equipa e copy eventos esgota-me mentalmente"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ex_6",
+          "dimension": "extraversion",
+          "text": "I thrive when leading writing workshops",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prospero quando lidero escrita workshops"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ex_7",
+          "dimension": "extraversion",
+          "text": "I prefer observing rather than actively participating",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro observar em vez de participar ativamente"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ex_8",
+          "dimension": "extraversion",
+          "text": "I am the most vocal person during copy planning meetings",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou a pessoa mais vocal durante copy reuniões de planeamento"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ex_9",
+          "dimension": "extraversion",
+          "text": "I need quiet focus time away from constant team collaboration",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Preciso de tempo de concentração silenciosa longe de colaboração constante da equipa"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ex_10",
+          "dimension": "extraversion",
+          "text": "I enjoy being the primary writing lead",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Gosto de ser o principal escrita líder"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ag_1",
+          "dimension": "agreeableness",
+          "text": "I forgive teammates in writing quickly when they make mistakes",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Perdoo teammates in escrita rapidamente quando cometem erros"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ag_2",
+          "dimension": "agreeableness",
+          "text": "I work cooperatively even with people I disagree with",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Trabalho cooperativamente mesmo com pessoas com quem discordo"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ag_3",
+          "dimension": "agreeableness",
+          "text": "I hold grudges against those who challenge my writing",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Guardo rancor contra aqueles que challenge a minha escrita"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ag_4",
+          "dimension": "agreeableness",
+          "text": "I am patient when teaching newcomers to copy",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou paciente ao ensinar novoscomers to copy"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ag_5",
+          "dimension": "agreeableness",
+          "text": "I get angry when people question my writing strategies",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Fico irritado quando as pessoas questionam escrita estratégias"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ag_6",
+          "dimension": "agreeableness",
+          "text": "I maintain composure during disagreements",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho a compostura durante desacordos"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ag_7",
+          "dimension": "agreeableness",
+          "text": "I find it hard to let go of past conflicts",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "É difícil para mim deixar ir conflitos passados"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ag_8",
+          "dimension": "agreeableness",
+          "text": "I stay calm when my copy approach is questioned",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho-me calmo quando a minha copy abordagem é questionada"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ag_9",
+          "dimension": "agreeableness",
+          "text": "I seek to prove wrong those who doubted me",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Procuro provar que estão errados aqueles que duvidaram de mim"
+        },
+        {
+          "id": "writer-copywriter_hexaco_ag_10",
+          "dimension": "agreeableness",
+          "text": "I collaborate well with diverse personalities",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Colaboro bem com personalidades diversas"
+        },
+        {
+          "id": "writer-copywriter_hexaco_co_1",
+          "dimension": "conscientiousness",
+          "text": "I always complete thorough copy research before major writing",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sempre completo copy pesquisa antes de grandes escrita"
+        },
+        {
+          "id": "writer-copywriter_hexaco_co_2",
+          "dimension": "conscientiousness",
+          "text": "I keep detailed records of all copy deliverables",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho registos detalhados de all copy entregáveis"
+        },
+        {
+          "id": "writer-copywriter_hexaco_co_3",
+          "dimension": "conscientiousness",
+          "text": "I sometimes skip writing reviews when feeling confident",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Às vezes ignoro escrita revisões quando me sinto confiante"
+        },
+        {
+          "id": "writer-copywriter_hexaco_co_4",
+          "dimension": "conscientiousness",
+          "text": "I strictly follow copy best practices even under time pressure",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sigo estritamente copy melhores práticas mesmo sob pressão de tempo"
+        },
+        {
+          "id": "writer-copywriter_hexaco_co_5",
+          "dimension": "conscientiousness",
+          "text": "I abandon copy best practices when deadlines are tight",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Abandono copy melhores práticas quando os prazos são apertados"
+        },
+        {
+          "id": "writer-copywriter_hexaco_co_6",
+          "dimension": "conscientiousness",
+          "text": "I am highly organized in managing copy tasks and deadlines",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou altamente organizado na gestão de copy tarefas e prazos"
+        },
+        {
+          "id": "writer-copywriter_hexaco_co_7",
+          "dimension": "conscientiousness",
+          "text": "I act impulsively rather than following systematic writing methodology",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Ajo impulsivamente em vez de seguir sistemática escrita metodologia"
+        },
+        {
+          "id": "writer-copywriter_hexaco_co_8",
+          "dimension": "conscientiousness",
+          "text": "I meticulously plan before executing implementing copy",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "I meticulously plan antes de executing implementar copy"
+        },
+        {
+          "id": "writer-copywriter_hexaco_co_9",
+          "dimension": "conscientiousness",
+          "text": "I struggle to maintain discipline when under writing deadline pressure",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Tenho dificuldade em manter a disciplina quando sob escrita pressão de prazos"
+        },
+        {
+          "id": "writer-copywriter_hexaco_co_10",
+          "dimension": "conscientiousness",
+          "text": "I always review copy thoroughly before finalizing",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sempre revejo copy thoroughly antes de finalizing"
+        },
+        {
+          "id": "writer-copywriter_hexaco_op_1",
+          "dimension": "openness",
+          "text": "I am fascinated by innovative approaches to copy",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Fico fascinado por abordagens para copy"
+        },
+        {
+          "id": "writer-copywriter_hexaco_op_2",
+          "dimension": "openness",
+          "text": "I enjoy experimenting with cutting-edge writing",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Gosto de experimentar vanguarda escrita"
+        },
+        {
+          "id": "writer-copywriter_hexaco_op_3",
+          "dimension": "openness",
+          "text": "I prefer sticking to traditional proven copy techniques only",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro manter-me nas comprovadas copy técnicas apenas"
+        },
+        {
+          "id": "writer-copywriter_hexaco_op_4",
+          "dimension": "openness",
+          "text": "I love exploring theoretical aspects of writing",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Adoro explorar aspetos teóricos de escrita"
+        },
+        {
+          "id": "writer-copywriter_hexaco_op_5",
+          "dimension": "openness",
+          "text": "I avoid trying unproven copy methods",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Evito experimentar uncomprovadas copy métodos"
+        },
+        {
+          "id": "writer-copywriter_hexaco_op_6",
+          "dimension": "openness",
+          "text": "I am drawn to creative solutions for writing problems",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou atraído por soluções criativas para escrita problemas"
+        },
+        {
+          "id": "writer-copywriter_hexaco_op_7",
+          "dimension": "openness",
+          "text": "I focus only on proven, safe approaches",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "I focus apenas on comprovadas, safe approaches"
+        },
+        {
+          "id": "writer-copywriter_hexaco_op_8",
+          "dimension": "openness",
+          "text": "I imagine future possibilities in the future of copy",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Imagino possibilidades futuras em o futuro de copy"
+        },
+        {
+          "id": "writer-copywriter_hexaco_op_9",
+          "dimension": "openness",
+          "text": "I am skeptical of experimental experimental writing ideas",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou cético em relação a experimentais escrita ideias"
+        },
+        {
+          "id": "writer-copywriter_hexaco_op_10",
+          "dimension": "openness",
+          "text": "I actively seek diverse perspectives from different copy communities",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Procuro ativamente perspetivas diversas de diferentes copy comunidades"
+        }
+      ]
+    },
+    "behavioral": {
+      "name": "Behavioral Styles",
+      "questions": [
+        {
+          "id": "writer-copywriter_behavioral_dom_1",
+          "dimension": "dominance",
+          "text": "I take charge of copy decisions",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Tomo conta de copy decisões"
+        },
+        {
+          "id": "writer-copywriter_behavioral_dom_2",
+          "dimension": "dominance",
+          "text": "I am direct and assertive about writing quality",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou direto e assertivo sobre escrita qualidade"
+        },
+        {
+          "id": "writer-copywriter_behavioral_dom_3",
+          "dimension": "dominance",
+          "text": "I prefer following others' lead",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro seguir a liderança dos outros"
+        },
+        {
+          "id": "writer-copywriter_behavioral_dom_4",
+          "dimension": "dominance",
+          "text": "I compete to achieve be the best at copy",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Compito para alcançar ser o melhor em copy"
+        },
+        {
+          "id": "writer-copywriter_behavioral_dom_5",
+          "dimension": "dominance",
+          "text": "I avoid confrontation",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Evito confrontos"
+        },
+        {
+          "id": "writer-copywriter_behavioral_dom_6",
+          "dimension": "dominance",
+          "text": "I make quick, decisive moves when writing issues arise",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Tomo decisões rápidas e decisivas quando escrita problemas surgem"
+        },
+        {
+          "id": "writer-copywriter_behavioral_dom_7",
+          "dimension": "dominance",
+          "text": "I let others drive the direction",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Deixo os outros conduzirem a direção"
+        },
+        {
+          "id": "writer-copywriter_behavioral_dom_8",
+          "dimension": "dominance",
+          "text": "I challenge traditional copy conventions",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Desafio copy convenções"
+        },
+        {
+          "id": "writer-copywriter_behavioral_dom_9",
+          "dimension": "dominance",
+          "text": "I prefer consensus over asserting my views",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro consenso em vez de impor as minhas opiniões"
+        },
+        {
+          "id": "writer-copywriter_behavioral_dom_10",
+          "dimension": "dominance",
+          "text": "I thrive under pressure during writing crises",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prospero sob pressão durante escrita crises"
+        },
+        {
+          "id": "writer-copywriter_behavioral_inf_1",
+          "dimension": "influence",
+          "text": "I am enthusiastic when discussing copy opportunities",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou entusiasta ao discutir copy oportunidades"
+        },
+        {
+          "id": "writer-copywriter_behavioral_inf_2",
+          "dimension": "influence",
+          "text": "I motivate others to join new writing initiatives",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Motivo os outros a join novos escrita iniciativas"
+        },
+        {
+          "id": "writer-copywriter_behavioral_inf_3",
+          "dimension": "influence",
+          "text": "I prefer copy documentation over verbal interactions",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro copy documentação em vez de interações verbais"
+        },
+        {
+          "id": "writer-copywriter_behavioral_inf_4",
+          "dimension": "influence",
+          "text": "I build strong relationships in the writing community",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Construo relacionamentos fortes em a escrita comunidade"
+        },
+        {
+          "id": "writer-copywriter_behavioral_inf_5",
+          "dimension": "influence",
+          "text": "I am reserved and quiet during copy meetings",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou reservado e silencioso durante copy reuniões"
+        },
+        {
+          "id": "writer-copywriter_behavioral_inf_6",
+          "dimension": "influence",
+          "text": "I inspire others with my vision for writing",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Inspiro os outros com a minha visão para escrita"
+        },
+        {
+          "id": "writer-copywriter_behavioral_inf_7",
+          "dimension": "influence",
+          "text": "I work better alone than collaboratively",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Trabalho melhor sozinho do que colaborativamente"
+        },
+        {
+          "id": "writer-copywriter_behavioral_inf_8",
+          "dimension": "influence",
+          "text": "I am optimistic about copy success",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou otimista sobre copy sucesso"
+        },
+        {
+          "id": "writer-copywriter_behavioral_inf_9",
+          "dimension": "influence",
+          "text": "I avoid writing networking events",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Evito escrita redeing eventos"
+        },
+        {
+          "id": "writer-copywriter_behavioral_inf_10",
+          "dimension": "influence",
+          "text": "I generate excitement about new copy projects",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Gero entusiasmo sobre novos copy projetos"
+        },
+        {
+          "id": "writer-copywriter_behavioral_ste_1",
+          "dimension": "steadiness",
+          "text": "I maintain composure during writing pressure",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho a compostura durante escrita pressão"
+        },
+        {
+          "id": "writer-copywriter_behavioral_ste_2",
+          "dimension": "steadiness",
+          "text": "I prefer stable, consistent copy methods",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro stable, consistentes copy métodos"
+        },
+        {
+          "id": "writer-copywriter_behavioral_ste_3",
+          "dimension": "steadiness",
+          "text": "I thrive on constant change and variety",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prospero com mudanças constantes e variedade"
+        },
+        {
+          "id": "writer-copywriter_behavioral_ste_4",
+          "dimension": "steadiness",
+          "text": "I am patient and supportive with junior team members learning copy",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou paciente e prestável com júnior team members a aprender copy"
+        },
+        {
+          "id": "writer-copywriter_behavioral_ste_5",
+          "dimension": "steadiness",
+          "text": "I get restless with slow-moving writing workflows",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Fico inquieto com escrita fluxos de trabalho"
+        },
+        {
+          "id": "writer-copywriter_behavioral_ste_6",
+          "dimension": "steadiness",
+          "text": "I value long-term professional copy relationships",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Valorizo profissionais copy relacionamentos"
+        },
+        {
+          "id": "writer-copywriter_behavioral_ste_7",
+          "dimension": "steadiness",
+          "text": "I adapt quickly to different writing situations",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Adapto-me rapidamente a diferentes escrita situações"
+        },
+        {
+          "id": "writer-copywriter_behavioral_ste_8",
+          "dimension": "steadiness",
+          "text": "I am consistent in my copy practices",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sou consistentese nos meus copy práticas"
+        },
+        {
+          "id": "writer-copywriter_behavioral_ste_9",
+          "dimension": "steadiness",
+          "text": "I embrace rapid changes",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Abraço mudanças rápidas"
+        },
+        {
+          "id": "writer-copywriter_behavioral_ste_10",
+          "dimension": "steadiness",
+          "text": "I create stability in chaotic writing environments",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Crio estabilidade em caóticos escrita ambientes"
+        },
+        {
+          "id": "writer-copywriter_behavioral_com_1",
+          "dimension": "compliance",
+          "text": "I follow copy standards and guidelines carefully",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Sigo copy padrões e diretrizes cuidadosamente"
+        },
+        {
+          "id": "writer-copywriter_behavioral_com_2",
+          "dimension": "compliance",
+          "text": "I analyze writing requirements systematically before acting",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Analiso escrita requisitos sistemáticaally antes de acting"
+        },
+        {
+          "id": "writer-copywriter_behavioral_com_3",
+          "dimension": "compliance",
+          "text": "I prefer flexibility over rigid structures",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Prefiro flexibility over rigid structures"
+        },
+        {
+          "id": "writer-copywriter_behavioral_com_4",
+          "dimension": "compliance",
+          "text": "I demand high quality in copy",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Exijo alta qualidade em copy"
+        },
+        {
+          "id": "writer-copywriter_behavioral_com_5",
+          "dimension": "compliance",
+          "text": "I take risks without much analysis",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Corro riscos sem muita análise"
+        },
+        {
+          "id": "writer-copywriter_behavioral_com_6",
+          "dimension": "compliance",
+          "text": "I maintain precise copy records",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Mantenho copy registos"
+        },
+        {
+          "id": "writer-copywriter_behavioral_com_7",
+          "dimension": "compliance",
+          "text": "I bend rules when opportunities arise",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Dobro regras quando surgem oportunidades"
+        },
+        {
+          "id": "writer-copywriter_behavioral_com_8",
+          "dimension": "compliance",
+          "text": "I value attention to detail in writing",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Valorizo a atenção ao detalhe em escrita"
+        },
+        {
+          "id": "writer-copywriter_behavioral_com_9",
+          "dimension": "compliance",
+          "text": "I act on intuition rather than systematic planning",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Ajo por intuição em vez de planeamento sistemático"
+        },
+        {
+          "id": "writer-copywriter_behavioral_com_10",
+          "dimension": "compliance",
+          "text": "I adhere strictly to copy best practices",
+          "answerType": "likert5",
+          "options": [
+            {
+              "text": "Strongly Disagree",
+              "value": "1",
+              "text_pt": "Discordo Totalmente"
+            },
+            {
+              "text": "Disagree",
+              "value": "2",
+              "text_pt": "Discordo"
+            },
+            {
+              "text": "Neutral",
+              "value": "3",
+              "text_pt": "Neutro"
+            },
+            {
+              "text": "Agree",
+              "value": "4",
+              "text_pt": "Concordo"
+            },
+            {
+              "text": "Strongly Agree",
+              "value": "5",
+              "text_pt": "Concordo Totalmente"
+            }
+          ],
+          "text_pt": "Adiro estritamente a copy melhores práticas"
+        }
+      ]
+    }
+  }
+}

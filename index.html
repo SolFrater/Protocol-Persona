@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personality Assessment</title>
+
+  <!-- SEO & Social Meta Tags (updated dynamically by app) -->
+  <meta name="title" content="AI Personality Assessment">
+  <meta name="description" content="Scientific personality assessment using AI-driven frameworks.">
+  <meta name="keywords" content="Personality, Assessment, AI">
+
+  <!-- Open Graph / Facebook (updated dynamically by app) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="">
+  <meta property="og:title" content="AI Personality Assessment">
+  <meta property="og:description" content="Scientific personality assessment.">
+  <meta property="og:image" content="">
+
+  <!-- Twitter / X (updated dynamically by app) -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="">
+  <meta property="twitter:title" content="AI Personality Assessment">
+  <meta property="twitter:description" content="Scientific personality assessment.">
+  <meta property="twitter:image" content="">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" crossorigin="anonymous">
+  
+  <style>
+    :root {
+      --slate-950: #020617;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--slate-950);
+      color: #f8fafc;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    .mono { font-family: 'JetBrains+Mono', monospace; }
+    .glass {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .hero-gradient {
+      background: radial-gradient(circle at 50% -20%, rgba(255,255,255,0.05) 0%, rgba(2,6,23,1) 70%);
+    }
+    @keyframes scan-line {
+      0% { transform: translateY(-100%); opacity: 0; }
+      50% { opacity: 1; }
+      100% { transform: translateY(100%); opacity: 0; }
+    }
+    .scanning-animation::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 2px;
+      background: white;
+      box-shadow: 0 0 15px white;
+      animation: scan-line 3s linear infinite;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    
+    ::selection { background: white; color: black; }
+  </style>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "react": "https://esm.sh/react@^19.2.3",
+      "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+      "react/": "https://esm.sh/react@^19.2.3/",
+      "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+      "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+      "html-to-image": "https://esm.sh/html-to-image@^1.11.11",
+      "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@^2.45.1",
+      "@solana/web3.js": "https://esm.sh/@solana/web3.js@^1.95.3"
+    }
+  }
+  </script>
+</head>
+<body class="hero-gradient">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
