@@ -122,6 +122,33 @@ const App = () => {
     return translations?.[name] || name;
   };
 
+  // Helper to translate role/position descriptions
+  const translateRoleDescription = (roleName: string): string => {
+    const descriptionKeyMap: Record<string, { type: 'positions' | 'staff'; key: string }> = {
+      'Goalkeeper': { type: 'positions', key: 'goalkeeper' },
+      'Centre Back': { type: 'positions', key: 'centreBack' },
+      'Full Back': { type: 'positions', key: 'fullBack' },
+      'Defensive Midfielder': { type: 'positions', key: 'defensiveMidfielder' },
+      'Central Midfielder': { type: 'positions', key: 'centralMidfielder' },
+      'Attacking Midfielder': { type: 'positions', key: 'attackingMidfielder' },
+      'Winger': { type: 'positions', key: 'winger' },
+      'Striker': { type: 'positions', key: 'striker' },
+      'Head Coach': { type: 'staff', key: 'headCoach' },
+      'Scout': { type: 'staff', key: 'scout' },
+      'Analyst': { type: 'staff', key: 'analyst' },
+      'Sporting Director': { type: 'staff', key: 'sportingDirector' },
+      'Goalkeeper Coach': { type: 'staff', key: 'goalkeeperCoach' },
+      'Physiotherapist': { type: 'staff', key: 'physiotherapist' },
+      'Physiologist': { type: 'staff', key: 'physiologist' },
+    };
+    const mapping = descriptionKeyMap[roleName];
+    if (mapping) {
+      const section = t[mapping.type] as Record<string, string>;
+      return section?.[mapping.key] || roleName;
+    }
+    return roleName;
+  };
+
   // Helper to get question text in current language
   const getQuestionText = (question: any): string => {
     if (language === 'pt' && question.text_pt) return question.text_pt;
@@ -490,8 +517,11 @@ const App = () => {
 
       // Create assessments array with 5 random questions per assessment
       const assessmentConfigs = [
-        { id: 'bigfive', name: 'HEXACO', fullName: 'HEXACO Personality', icon: 'Brain', color: 'from-violet-600 to-purple-700' },
-        { id: 'behavioral', name: 'Behavioral', fullName: 'Behavioral Styles', icon: 'Activity', color: 'from-emerald-600 to-teal-700' }
+        { id: 'personality', name: 'Personalidade', fullName: 'Perfil de Personalidade', icon: 'Brain', color: 'from-violet-600 to-purple-700' },
+        { id: 'mindset', name: 'Mentalidade', fullName: 'Mentalidade & Disciplina', icon: 'Target', color: 'from-amber-600 to-orange-700' },
+        { id: 'tactical', name: 'Tática', fullName: 'Inteligência Tática', icon: 'Radar', color: 'from-blue-600 to-cyan-700' },
+        { id: 'leadership', name: 'Liderança', fullName: 'Liderança & Influência', icon: 'Shield', color: 'from-red-600 to-rose-700' },
+        { id: 'resilience', name: 'Resiliência', fullName: 'Resiliência & Adaptação', icon: 'Activity', color: 'from-emerald-600 to-teal-700' }
       ];
 
       const assessments = assessmentConfigs.map(config => {
@@ -528,13 +558,12 @@ const App = () => {
 
   // Calculate scores for all assessments from answers
   const calculateScores = () => {
-    const results: Record<string, Record<string, number>> = {
-      bigfive: {},
-      disc: {},
-      cliftonstrengths: {},
-      hogan: {},
-      mbti: {}
-    };
+    const results: Record<string, Record<string, number>> = {};
+
+    // Initialize results dynamically from actual assessments
+    randomizedAssessments.forEach(assessment => {
+      results[assessment.id] = {};
+    });
 
     // Group questions by assessment and dimension
     randomizedAssessments.forEach(assessment => {
@@ -560,53 +589,31 @@ const App = () => {
       });
     });
 
-    // For MBTI, calculate type preference
-    let mbtiType = '';
-    const mbti = results.mbti;
-
-    if (Object.keys(mbti).length > 0) {
-      // Calculate E vs I
-      const eiScore = (mbti.extraversion_introversion || 50);
-      mbtiType += eiScore >= 50 ? 'E' : 'I';
-
-      // Calculate S vs N
-      const snScore = (mbti.sensing_intuition || 50);
-      mbtiType += snScore >= 50 ? 'N' : 'S';
-
-      // Calculate T vs F
-      const tfScore = (mbti.thinking_feeling || 50);
-      mbtiType += tfScore >= 50 ? 'T' : 'F';
-
-      // Calculate J vs P
-      const jpScore = (mbti.judging_perceiving || 50);
-      mbtiType += jpScore >= 50 ? 'J' : 'P';
-    }
-
-    return {
-      bigfive: results.bigfive,
-      disc: results.disc,
-      cliftonstrengths: results.cliftonstrengths,
-      hogan: results.hogan,
-      mbti: mbtiType
-    };
+    return results;
   };
 
-  // Get predominant Big Five trait
+  // Get predominant trait across all assessments
   const getPredominantTrait = () => {
     if (Object.keys(answers).length === 0) return null;
 
     const scores = calculateScores();
-    const bigFive = scores.bigfive;
 
-    if (!bigFive || Object.keys(bigFive).length === 0) return null;
+    // Collect all traits from all assessments
+    const allTraits: { name: string; value: number }[] = [];
+    Object.values(scores).forEach(assessmentScores => {
+      if (assessmentScores && typeof assessmentScores === 'object') {
+        Object.entries(assessmentScores).forEach(([dimension, value]) => {
+          allTraits.push({
+            name: dimension.charAt(0).toUpperCase() + dimension.slice(1).replace(/_/g, ' '),
+            value: value as number
+          });
+        });
+      }
+    });
 
-    // Convert bigFive object to array of traits with capitalized names
-    const traits = Object.entries(bigFive).map(([dimension, value]) => ({
-      name: dimension.charAt(0).toUpperCase() + dimension.slice(1),
-      value: value
-    }));
+    if (allTraits.length === 0) return null;
 
-    const predominant = traits.reduce((max, trait) => trait.value > max.value ? trait : max, traits[0]);
+    const predominant = allTraits.reduce((max, trait) => trait.value > max.value ? trait : max, allTraits[0]);
     return predominant;
   };
 
@@ -655,8 +662,9 @@ const App = () => {
 
   const shareToX = () => {
     if (!report) return;
-    const hashtag = APP_CONFIG.version === 'football' ? '#ScoutProfile #Football' : '#EgoScan #Web3';
-    const text = `${APP_CONFIG.name} complete. Archetype: ${report.title}. "${report.cryptoPersona}"\n\nAnalyze your edge: ${window.location.origin} ${hashtag}`;
+    const hashtag = '#ScoutProfile #Football';
+    const personaText = (report as any).footballPersona || report.cryptoPersona;
+    const text = `${APP_CONFIG.name} complete. Archetype: ${report.title}. "${personaText}"\n\nAnalyze your edge: ${window.location.origin} ${hashtag}`;
     window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}`, '_blank');
   };
 
@@ -740,7 +748,7 @@ const App = () => {
 
     // Persona (Football or Crypto)
     doc.setFont('helvetica', 'bold');
-    const personaLabel = isFootball ? 'Football Persona:' : 'Crypto Persona:';
+    const personaLabel = isFootball ? `${t.strategicReport}:` : 'Crypto Persona:';
     const personaText = (report as any).footballPersona || report.cryptoPersona;
     doc.text(personaLabel, margin, yPos);
     yPos += 7;
@@ -753,7 +761,7 @@ const App = () => {
     doc.setFontSize(14);
     doc.setFont('helvetica', 'bold');
     doc.setTextColor(34, 197, 94); // Green
-    doc.text('Core Strengths:', margin, yPos);
+    doc.text(`${t.coreStrengths}:`, margin, yPos);
     yPos += 8;
     doc.setFontSize(11);
     doc.setFont('helvetica', 'normal');
@@ -773,7 +781,7 @@ const App = () => {
     } else {
       doc.setTextColor(168, 85, 247); // Purple for web3
     }
-    doc.text('Potential Risks:', margin, yPos);
+    doc.text(`${t.potentialRisks}:`, margin, yPos);
     yPos += 8;
     doc.setFontSize(11);
     doc.setFont('helvetica', 'normal');
@@ -789,7 +797,7 @@ const App = () => {
     doc.setFontSize(14);
     doc.setFont('helvetica', 'bold');
     doc.setTextColor(251, 191, 36); // Amber
-    doc.text('Development Areas:', margin, yPos);
+    doc.text(`${t.developmentAreas}:`, margin, yPos);
     yPos += 8;
     doc.setFontSize(11);
     doc.setFont('helvetica', 'normal');
@@ -1262,19 +1270,13 @@ const App = () => {
           <div className="flex flex-col items-center py-20 gap-32">
             <div className="flex flex-col items-center text-center gap-10 px-4">
               <div className={`bg-gradient-to-r ${colors.gradientFromLight} ${colors.gradientToLight} border ${colors.borderPrimary} px-5 py-2 rounded-full text-white text-xs font-black uppercase tracking-[0.3em] animate-pulse`}>
-                {APP_CONFIG.version === 'football' ? 'Football Intelligence Standard v1.0' : 'Web3 Intelligence Standard v5.0'}
+                Football Intelligence Standard v1.0
               </div>
               <h2 className="text-4xl sm:text-5xl md:text-7xl font-black tracking-tighter leading-tight md:leading-[0.9] max-w-6xl px-4">
-                {APP_CONFIG.version === 'football' ? (
-                  <>KNOW THE PLAYER <br/><span className={APP_CONFIG.version === 'football' ? 'text-red-500 italic' : 'text-purple-400 italic'}>BEYOND THE STATS</span></>
-                ) : (
-                  <>REVEAL YOUR <br/><span className={APP_CONFIG.version === 'football' ? 'text-red-500 italic' : 'text-purple-400 italic'}>WEB3 EGO</span></>
-                )}
+                {t.taglineYouth} <br/><span className="text-red-500 italic">{t.taglineAdult}</span>
               </h2>
               <p className="text-xl text-white max-w-2xl font-bold leading-relaxed opacity-80">
-                {APP_CONFIG.version === 'football'
-                  ? 'Scientific personality assessment for football professionals. Discover your cognitive strengths, playing style, and development areas using AI.'
-                  : 'Cognitive strategy with science backing for the decentralized era. Calculate your risk profile and strategic archetype using AI.'}
+                {t.descriptionFootball}
               </p>
               {user ? (
                 <div className="flex flex-col gap-3 mt-4">
@@ -1312,13 +1314,13 @@ const App = () => {
               <>
                 <div className="text-center space-y-4 max-w-3xl">
                   <div className={`bg-gradient-to-r ${colors.gradientFromLight} ${colors.gradientToLight} border ${colors.borderPrimary} px-5 py-2 rounded-full text-white text-xs font-black uppercase tracking-[0.3em] inline-block`}>
-                    Step 1 of 3
+                    {t.step} 1 {t.stepOf} 3
                   </div>
                   <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-white">
-                    SELECT YOUR CATEGORY
+                    {t.selectCategory}
                   </h2>
                   <p className="text-lg text-white/70 font-bold">
-                    Are you a player or part of the technical staff?
+                    {t.categoryPrompt}
                   </p>
                 </div>
 
@@ -1332,10 +1334,10 @@ const App = () => {
                         <Target className={`w-8 h-8 ${colors.textPrimary} ${colors.hoverTextPrimary}`} />
                       </div>
                       <h3 className="text-2xl font-black uppercase tracking-tight text-white">
-                        Player
+                        {t.player}
                       </h3>
                       <p className="text-sm text-white/60 font-bold">
-                        On-field positions & playing roles
+                        {t.onFieldPositions}
                       </p>
                     </div>
                   </button>
@@ -1349,10 +1351,10 @@ const App = () => {
                         <Clipboard className={`w-8 h-8 ${colors.textPrimary} ${colors.hoverTextPrimary}`} />
                       </div>
                       <h3 className="text-2xl font-black uppercase tracking-tight text-white">
-                        Technical Staff
+                        {t.technicalStaff}
                       </h3>
                       <p className="text-sm text-white/60 font-bold">
-                        Coaching, analysis & support roles
+                        {t.coachingRoles}
                       </p>
                     </div>
                   </button>
@@ -1362,7 +1364,7 @@ const App = () => {
                   onClick={() => setCurrentStep('landing')}
                   className="mt-4 text-white/60 hover:text-white font-bold uppercase text-sm tracking-widest transition-colors"
                 >
-                  ← Back
+                  {t.back}
                 </button>
               </>
             ) : (
@@ -1370,16 +1372,16 @@ const App = () => {
               <>
                 <div className="text-center space-y-4 max-w-3xl">
                   <div className={`bg-gradient-to-r ${colors.gradientFromLight} ${colors.gradientToLight} border ${colors.borderPrimary} px-5 py-2 rounded-full text-white text-xs font-black uppercase tracking-[0.3em] inline-block`}>
-                    Step {APP_CONFIG.version === 'football' && selectedCategory ? '2 of 3' : '1 of 2'}
+                    {t.step} {APP_CONFIG.version === 'football' && selectedCategory ? `2 ${t.stepOf} 3` : `1 ${t.stepOf} 2`}
                   </div>
                   <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-white">
-                    SELECT YOUR {selectedCategory === 'player' ? 'POSITION' : selectedCategory === 'staff' ? 'ROLE' : APP_CONFIG.terminology.roleLabel}
+                    {selectedCategory === 'player' ? t.selectPosition : selectedCategory === 'staff' ? t.selectRole : APP_CONFIG.terminology.roleLabel}
                   </h2>
                   <p className="text-lg text-white/70 font-bold">
                     {selectedCategory === 'player'
-                      ? 'Choose your playing position on the field'
+                      ? t.choosePlayingPosition
                       : selectedCategory === 'staff'
-                      ? 'Choose your role in the technical staff'
+                      ? t.chooseTechnicalRole
                       : APP_CONFIG.terminology.rolePrompt}
                   </p>
                 </div>
@@ -1403,7 +1405,7 @@ const App = () => {
                               {translatePositionName(role.name)}
                             </h3>
                             <p className="text-xs text-white/60 font-bold">
-                              {role.description}
+                              {translateRoleDescription(role.name)}
                             </p>
                           </div>
                         </button>
@@ -1421,7 +1423,7 @@ const App = () => {
                   }}
                   className="mt-4 text-white/60 hover:text-white font-bold uppercase text-sm tracking-widest transition-colors"
                 >
-                  ← Back
+                  {t.back}
                 </button>
               </>
             )}
@@ -1432,13 +1434,13 @@ const App = () => {
           <div className="flex flex-col items-center py-20 gap-12 animate-in fade-in duration-500">
             <div className="text-center space-y-4 max-w-3xl">
               <div className={`bg-gradient-to-r ${colors.gradientFromLight} ${colors.gradientToLight} border ${colors.borderPrimary} px-5 py-2 rounded-full text-white text-xs font-black uppercase tracking-[0.3em] inline-block`}>
-                Step 3 of 3
+                {t.step} 3 {t.stepOf} 3
               </div>
               <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-white">
-                QUAL É A TUA IDADE?
+                {t.whatsYourAge}
               </h2>
               <p className="text-lg text-white/70 font-bold">
-                Isto ajuda-nos a personalizar as questões para o teu nível de desenvolvimento
+                {t.ageHelpText}
               </p>
             </div>
 
@@ -1452,10 +1454,10 @@ const App = () => {
                     <Users className={`w-8 h-8 ${colors.textPrimary} ${colors.hoverTextPrimary}`} />
                   </div>
                   <h3 className="text-2xl font-black uppercase tracking-tight text-white">
-                    Formação (13-18 anos)
+                    {t.youthCategory}
                   </h3>
                   <p className="text-sm text-white/60 font-bold">
-                    Jogadores em desenvolvimento e categorias jovens
+                    {t.youthDescription}
                   </p>
                 </div>
               </button>
@@ -1469,10 +1471,10 @@ const App = () => {
                     <Star className={`w-8 h-8 ${colors.textPrimary} ${colors.hoverTextPrimary}`} />
                   </div>
                   <h3 className="text-2xl font-black uppercase tracking-tight text-white">
-                    Sénior (19+ anos)
+                    {t.seniorCategory}
                   </h3>
                   <p className="text-sm text-white/60 font-bold">
-                    Jogadores profissionais e futebol sénior
+                    {t.seniorDescription}
                   </p>
                 </div>
               </button>
@@ -1482,7 +1484,7 @@ const App = () => {
               onClick={() => setCurrentStep('roleSelection')}
               className="mt-4 text-white/60 hover:text-white font-bold uppercase text-sm tracking-widest transition-colors"
             >
-              ← Back
+              {t.back}
             </button>
           </div>
         )}
@@ -1511,7 +1513,7 @@ const App = () => {
               {/* Assessment Name - Always Visible */}
               <div className={`text-center bg-gradient-to-r ${colors.gradientFromLight} ${colors.gradientToLight} border ${colors.borderPrimary} py-4 px-6 rounded-xl`}>
                 <h2 className="text-2xl font-black uppercase tracking-tight text-white">{currentAssessment.fullName}</h2>
-                <p className="text-sm text-white/60 mt-1">Question {activeQuestionIndex + 1} of {currentAssessment.questions.length}</p>
+                <p className="text-sm text-white/60 mt-1">{t.question} {activeQuestionIndex + 1} {t.of} {currentAssessment.questions.length}</p>
               </div>
 
               {/* Progress Bar */}
@@ -1549,8 +1551,8 @@ const App = () => {
             {isGenerating ? (
                <div className="flex flex-col items-center justify-center py-40 gap-8">
                 <RefreshCw className="w-14 h-14 text-white animate-spin opacity-30" />
-                <h3 className="text-2xl font-black uppercase tracking-[0.5em] animate-pulse text-white">Synthesizing Archetype...</h3>
-                <p className="text-sm text-white font-bold tracking-[0.2em] uppercase opacity-60">Processing cognitive vectors with Claude Haiku 3.5</p>
+                <h3 className="text-2xl font-black uppercase tracking-[0.5em] animate-pulse text-white">{t.synthesizing}</h3>
+                <p className="text-sm text-white font-bold tracking-[0.2em] uppercase opacity-60">{t.processingVectors}</p>
                </div>
             ) : report && (
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
@@ -1582,7 +1584,7 @@ const App = () => {
                               </div>
                             ) : (
                               <p className="text-sm font-bold text-white uppercase tracking-[0.3em] opacity-60">
-                                {APP_CONFIG.version === 'football' ? 'Perfil Validado' : 'Ego Index Verified'}
+                                {t.profileValidated}
                               </p>
                             );
                           })()}
@@ -1591,7 +1593,7 @@ const App = () => {
                        <div className="border-t border-white/10 pt-6"></div>
                     </div>
                     <div className="grid gap-3">
-                      <button onClick={() => toPng(cardRef.current!, { pixelRatio: 3, quality: 1.0 }).then(u => { const l = document.createElement('a'); l.download='ego-scan-card.png'; l.href=u; l.click(); })} className={`w-full bg-gradient-to-r ${colors.bgPrimary} ${colors.gradientTo} text-white py-4 rounded-xl font-black uppercase text-sm tracking-[0.3em] shadow-xl ${colors.shadowPrimary} hover:scale-[1.02] transition-all flex items-center justify-center gap-3`}><Download className="w-5 h-5" /> Download Card</button>
+                      <button onClick={() => toPng(cardRef.current!, { pixelRatio: 3, quality: 1.0 }).then(u => { const l = document.createElement('a'); l.download='ego-scan-card.png'; l.href=u; l.click(); })} className={`w-full bg-gradient-to-r ${colors.bgPrimary} ${colors.gradientTo} text-white py-4 rounded-xl font-black uppercase text-sm tracking-[0.3em] shadow-xl ${colors.shadowPrimary} hover:scale-[1.02] transition-all flex items-center justify-center gap-3`}><Download className="w-5 h-5" /> {t.downloadCard}</button>
                       <button onClick={downloadPDF} className={`w-full bg-gradient-to-r ${colors.bgPrimary} ${colors.gradientTo} text-white py-4 rounded-xl font-black uppercase text-sm tracking-[0.3em] shadow-xl ${colors.shadowPrimary} hover:scale-[1.02] transition-all flex items-center justify-center gap-3`}><FileText className="w-5 h-5" /> {t.downloadPDFReport}</button>
                       <button onClick={shareToX} className="w-full bg-[#1DA1F2] text-white py-4 rounded-xl font-black uppercase text-sm tracking-[0.3em] shadow-xl hover:scale-[1.02] transition-all flex items-center justify-center gap-3"><Twitter className="w-5 h-5 fill-current" /> {t.blastToX}</button>
                       <button onClick={() => setCurrentStep('landing')} className={`w-full bg-white/5 border ${colors.borderPrimary} py-4 rounded-xl font-black uppercase text-sm tracking-[0.3em] hover:${colors.bgPrimaryLight} transition-all text-white`}>{t.backToHome}</button>
@@ -1607,25 +1609,25 @@ const App = () => {
                             <Brain className="w-8 h-8 md:w-12 md:h-12 text-purple-400" />
                             <Activity className="w-4 h-4 md:w-6 md:h-6 text-green-400 absolute -bottom-1 -right-1 animate-pulse" />
                           </div>
-                          <h3 className="text-3xl md:text-5xl font-black uppercase tracking-tighter text-white">{APP_CONFIG.terminology.reportTitle}</h3>
+                          <h3 className="text-3xl md:text-5xl font-black uppercase tracking-tighter text-white">{t.strategicReport}</h3>
                         </div>
                         <p className="text-xl md:text-3xl font-black leading-relaxed italic mb-8 md:mb-12 text-white opacity-95">"{report.summary}"</p>
                       </div>
                       <div className="space-y-6">
                         <div className="bg-gradient-to-r from-green-500/10 to-green-400/5 border border-green-400/30 p-6 md:p-8 rounded-2xl">
-                           <h5 className="text-xs md:text-sm font-black uppercase tracking-[0.3em] md:tracking-[0.4em] text-green-400 mb-4">Core Strengths</h5>
+                           <h5 className="text-xs md:text-sm font-black uppercase tracking-[0.3em] md:tracking-[0.4em] text-green-400 mb-4">{t.coreStrengths}</h5>
                            <ul className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs md:text-sm font-bold uppercase text-white opacity-90">
                              {report.strengths.map((s,i) => <li key={i} className="flex gap-2"><span className="text-green-400">•</span> <span>{s}</span></li>)}
                            </ul>
                         </div>
                         <div className="bg-gradient-to-r from-purple-500/10 to-purple-600/5 border border-purple-500/30 p-6 md:p-8 rounded-2xl">
-                           <h5 className="text-xs md:text-sm font-black uppercase tracking-[0.3em] md:tracking-[0.4em] text-purple-400 mb-4">Potential Risks</h5>
+                           <h5 className="text-xs md:text-sm font-black uppercase tracking-[0.3em] md:tracking-[0.4em] text-purple-400 mb-4">{t.potentialRisks}</h5>
                            <ul className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs md:text-sm font-bold uppercase text-white opacity-90">
                              {report.risks.map((r,i) => <li key={i} className="flex gap-2"><span className="text-purple-400">•</span> <span>{r}</span></li>)}
                            </ul>
                         </div>
                         <div className="bg-gradient-to-r from-amber-500/10 to-orange-400/5 border border-amber-400/30 p-6 md:p-8 rounded-2xl">
-                           <h5 className="text-xs md:text-sm font-black uppercase tracking-[0.3em] md:tracking-[0.4em] text-amber-400 mb-4">Development Areas</h5>
+                           <h5 className="text-xs md:text-sm font-black uppercase tracking-[0.3em] md:tracking-[0.4em] text-amber-400 mb-4">{t.developmentAreas}</h5>
                            <ul className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs md:text-sm font-bold uppercase text-white opacity-90">
                              {report.recommendations.map((rec,i) => <li key={i} className="flex gap-2"><span className="text-amber-400">•</span> <span>{rec}</span></li>)}
                            </ul>
