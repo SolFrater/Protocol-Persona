@@ -1,6 +1,7 @@
 // /src/config/app-config.ts - Protocol Persona (Web3)
 
 interface AppConfig {
+  version: 'web3';
   name: string;
   tagline: string;
   domain: string;
@@ -24,6 +25,7 @@ interface AppConfig {
 }
 
 export const APP_CONFIG: AppConfig = {
+  version: 'web3',
   name: 'Protocol Persona',
   tagline: 'Decode your team\'s cognitive protocol',
   domain: 'protocolpersona.com',
