@@ -176,7 +176,7 @@ export const translations: Record<Language, Translations> = {
 
     // Results
     synthesizing: 'A Sintetizar Arquétipo...',
-    processingVectors: 'A processar vetores cognitivos com Claude Haiku 3.5',
+    processingVectors: 'A processar vetores cognitivos com Claude Haiku 4.5',
     downloadCard: 'Download Card',
     downloadPDF: 'Download Relatório PDF',
     shareToX: 'Partilhar no X',
@@ -299,7 +299,7 @@ export const translations: Record<Language, Translations> = {
 
     // Results
     synthesizing: 'Sintetizando Arquetipo...',
-    processingVectors: 'Procesando vectores cognitivos con Claude Haiku 3.5',
+    processingVectors: 'Procesando vectores cognitivos con Claude Haiku 4.5',
     downloadCard: 'Descargar Tarjeta',
     downloadPDF: 'Descargar Informe PDF',
     shareToX: 'Compartir en X',
@@ -422,7 +422,7 @@ export const translations: Record<Language, Translations> = {
 
     // Results
     synthesizing: 'Synthesizing Archetype...',
-    processingVectors: 'Processing cognitive vectors with Claude Haiku 3.5',
+    processingVectors: 'Processing cognitive vectors with Claude Haiku 4.5',
     downloadCard: 'Download Card',
     downloadPDF: 'Download PDF Report',
     shareToX: 'Share to X',
@@ -545,7 +545,7 @@ export const translations: Record<Language, Translations> = {
 
     // Results
     synthesizing: 'جاري تصنيف النموذج...',
-    processingVectors: 'معالجة المتجهات المعرفية مع Claude Haiku 3.5',
+    processingVectors: 'معالجة المتجهات المعرفية مع Claude Haiku 4.5',
     downloadCard: 'تنزيل البطاقة',
     downloadPDF: 'تنزيل تقرير PDF',
     shareToX: 'مشاركة على X',
@@ -668,7 +668,7 @@ export const translations: Record<Language, Translations> = {
 
     // Results
     synthesizing: 'Synthèse de l\'archétype...',
-    processingVectors: 'Traitement des vecteurs cognitifs avec Claude Haiku 3.5',
+    processingVectors: 'Traitement des vecteurs cognitifs avec Claude Haiku 4.5',
     downloadCard: 'Télécharger la carte',
     downloadPDF: 'Télécharger le rapport PDF',
     shareToX: 'Partager sur X',
@@ -791,7 +791,7 @@ export const translations: Record<Language, Translations> = {
 
     // Results
     synthesizing: 'Archetyp wird synthetisiert...',
-    processingVectors: 'Verarbeite kognitive Vektoren mit Claude Haiku 3.5',
+    processingVectors: 'Verarbeite kognitive Vektoren mit Claude Haiku 4.5',
     downloadCard: 'Karte herunterladen',
     downloadPDF: 'PDF-Bericht herunterladen',
     shareToX: 'Auf X teilen',

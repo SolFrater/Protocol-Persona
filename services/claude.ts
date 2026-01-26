@@ -1,8 +1,8 @@
 import { AssessmentResult, AIReport } from "../types";
 
 /**
- * Claude AI Service - Using Claude Haiku 3.5 (Backend API)
- * Model: claude-3-5-haiku-20241022
+ * Claude AI Service - Using Claude Haiku 4.5 (Backend API)
+ * Model: claude-haiku-4-5-20251001
  *
  * SECURITY: API calls are now routed through secure backend endpoints.
  * - API key is stored server-side (NEVER exposed to client)

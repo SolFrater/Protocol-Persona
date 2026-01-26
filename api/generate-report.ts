@@ -161,7 +161,7 @@ export default async function handler(
 
     // 8. Chamar Claude API
     const response = await client.messages.create({
-      model: 'claude-3-5-haiku-20241022',
+      model: 'claude-haiku-4-5-20251001',
       max_tokens: body.isQuick ? 2000 : 8000,
       messages: [{
         role: 'user',
